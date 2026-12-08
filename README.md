@@ -1,4 +1,12 @@
-# docencia-ia
+# docenc-IA
+
+![docenc-IA: skills de Claude para docentes](docs/img/vista-previa.png)
+
+[![Licencia código: MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-blue)](LICENSE)
+[![Licencia contenidos: CC BY 4.0](https://img.shields.io/badge/contenidos-CC%20BY%204.0-green)](LICENSE)
+![Funciona con Claude Code y claude.ai](https://img.shields.io/badge/Claude%20Code%20%C2%B7%20claude.ai-skills-orange)
+
+> Repositorio: `docencia-ia`. [English summary](#english-summary) al final.
 
 **Skills de Claude para planear un periodo escolar completo con rigor: de la malla curricular a la
 habilitación.** Un docente dice qué se vio en clase y Claude produce los documentos en PDF, con el
@@ -22,6 +30,12 @@ pedagógico del docente.
 *Todo sale del piloto incluido (Filosofía 10.°, periodo IV), compilado con el «Colegio Demo».*
 
 ---
+
+## Pruébalo en 5 minutos
+
+1. Clona el repo y ábrelo con Claude Code, o sube los `.zip` de `recursos/skills/` a claude.ai.
+2. Mira un periodo completo ya resuelto en [`curriculo/filosofia/10/`](curriculo/filosofia/10/): malla, parcelación, programa, talleres y habilitación.
+3. Pídele a Claude: *«Configura el kit para mi colegio»* y luego *«Planeemos mi materia, periodo I»*.
 
 ## El problema
 
@@ -157,7 +171,28 @@ trabajo en el aula durante 2026. Se construyó y se probó con periodos reales, 
 con cada documento entregado. Este repositorio es la versión genérica, sin datos de ningún colegio
 ni de ningún estudiante.
 
+## Contribuir
+
+Las ideas y correcciones son bienvenidas por [issues](https://github.com/Jlugob/docencia-ia/issues).
+Sirve especialmente que lo pruebes con **otra materia, otro grado o el marco curricular de otro
+país** y cuentes qué falló o qué ajustarías. Si el kit te sirvió en tu colegio, una estrella ⭐ ayuda
+a que otros docentes lo encuentren.
+
 ## Licencia
 
 Código (clases LaTeX, scripts): MIT. Textos, criterios y ejemplos: CC BY 4.0. Detalle en
 [`LICENSE`](LICENSE).
+
+---
+
+## English summary
+
+**docenc-IA** is an open set of [Claude](https://claude.ai) skills that helps teachers plan a whole
+school term rigorously, not with a single prompt: curriculum map, class-by-class schedule, student
+and parent syllabus, workshops, quizzes, term exams (LaTeX → PDF) and a make-up plan. Every document
+shares the same learning outcomes, and Claude never invents the syllabus: it asks what was actually
+covered in class, proposes a plan before writing, and runs review scripts before delivery. It works
+in Claude Code (full flow) and claude.ai (packaged skills in `recursos/skills/`), is configurable for
+any school (name, logo, colors, pedagogical profile), and defaults to the Colombian national
+framework (MEN). Docs and examples are in Spanish. Code is MIT; texts and examples are CC BY 4.0.
+
